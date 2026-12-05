@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>研究缺口挖掘助手 · MVP v0.5</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="app-header">
+  <div class="brand">
+    <strong>研究缺口挖掘助手 <span class="small" style="opacity:.75">MVP v0.5</span></strong>
+    <span>31–60 篇 PDF → 可校验证据 → 四类缺口 → 3–5 个带证据选题 → Markdown</span>
+  </div>
+  <div class="header-actions">
+    <span class="mode-badge engine-badge" id="engineBadge">检查环境…</span>
+    <span class="mode-badge" id="modeBadge">快速模式</span>
+    <button class="btn small" onclick="openHelp()">使用说明</button>
+    <button class="btn small" onclick="openHistory()">记录</button>
+    <button class="btn small" onclick="confirmReset()">重新开始</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div id="configNotice" class="notice warning hidden"></div>
+  <div id="resumeBanner" class="resume-banner hidden"></div>
+  <nav class="stepper" id="stepper" aria-label="步骤导航"></nav>
+  <div class="progress-wrap"><div id="progressBar"></div></div>
+
+  <!-- Step 1: Upload -->
+  <section id="step-upload" class="panel active">
+    <div class="panel-head">
+      <h2>1. 上传文献</h2>
+      <p>选择 31–60 篇中英文 PDF。系统解析正文、抽取五类证据并在运行时校验引文；也可先载入 32 条演示数据体验主线。</p>
+    </div>
+
+    <div class="mode-grid">
+      <div class="mode-card selected" id="modeQuick" onclick="setMode('quick')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')setMode('quick')">
+        <h3>快速模式（推荐赶时间）</h3>
+        <p>AI 结果可一键批量采纳；导出前仍必须完成一次确认，不能绕过检查点。</p>
+        <span class="tag">批量操作 · 少点击</span>
+      </div>
+      <div class="mode-card" id="modeFine" onclick="setMode('fine')" role="button" tabindex="0" onkeydown="if(event.key==='Enter')setMode('fine')">
+        <h3>精细模式（推荐较真核对）</h3>
+        <p>逐条查看证据、打开原文页、编辑抽取值；编辑后依赖缺口/选题自动标记「需复核」。</p>
+        <span class="tag">逐条核对 · 可编辑</span>
+      </div>
+    </div>
+
+    <div class="upload-grid">
+      <div class="card">
+        <h3>选择自备 PDF</h3>
+        <p class="muted">支持一次选择多篇 PDF；只接受 .pdf，单文件 ≤50MB，单批 ≤500MB、≤300 页/篇。没有 31 篇文件？可载入演示批次。</p>
+        <div class="upload-actions">
+          <label class="btn primary" for="fileInput">选择 PDF 文件</label>
+          <input id="fileInput" type="file" multiple accept=".pdf,application/pdf" onchange="handleFileSelect(event)" hidden>
+          <button class="btn ghost" onclick="loadDemo()">载入演示批次（32 篇）</button>
+          <button class="btn ghost" onclick="clearPendingFiles()">清空清单</button>
+        </div>
+        <div id="demoNote" class="demo-note hidden">演示批次为内置 32 条示例数据：不解析用户文件、不调用模型，缺口新颖性仅相对于示例文献。</div>
+      </div>
+      <div class="card">
+        <h3>批次状态</h3>
+        <div id="uploadStats" class="small muted">尚未建立批次。</div>
+        <div id="uploadHint" class="notice warning" style="margin-top:10px">主线要求 31–60 篇 PDF；少于 31 篇或多于 60 篇将被阻止。</div>
+        <div class="actions-row">
+          <button id="parseBtn" class="btn primary" onclick="startAnalyze()" disabled title="请先选择 31–60 篇 PDF">开始分析</button>
+          <button class="btn ghost" onclick="openPrivacy()">数据处理说明</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="analysisCard" class="card analysis-card hidden">
+      <div class="analysis-head">
+        <h3 style="margin:0">分析进度</h3>
+        <span id="analysisPercent" class="badge blue">0%</span>
+      </div>
+      <div class="analysis-bar"><div id="analysisBar" style="width:0"></div></div>
+      <div id="analysisStage" class="small"></div>
+      <div id="analysisMeta" class="analysis-meta"></div>
+      <div id="analysisActions" class="actions-row"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h3>文件清单</h3><span id="fileCount" class="muted small"></span></div>
+      <div id="fileList"><div class="empty"><strong>还没有文件</strong>选择 31–60 篇 PDF，或载入演示批次。</div></div>
+    </div>
+
+    <div id="failureBox" class="card hidden">
+      <div class="card-head"><h3>失败、重复与部分抽取</h3><span class="badge amber" id="failureCount">0</span></div>
+      <div id="failureList"></div>
+    </div>
+
+    <div class="panel-actions">
+      <span class="muted small">单篇失败不阻塞整批；失败原因与建议处理会出现在清单和导出报告里。</span>
+      <div class="right">
+        <button id="nextToEvidence" class="btn primary" onclick="goStep(2)" disabled title="请先完成分析或载入演示批次">下一步：查看证据矩阵</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 2: Evidence -->
+  <section id="step-evidence" class="panel">
+    <div class="panel-head">
+      <h2>2. 证据矩阵</h2>
+      <p>逐篇对照研究问题、方法、样本/数据、结论与局限。点击单元格查看抽取值、校验状态，并打开原文页核对引文。</p>
+    </div>
+    <div class="coverage-grid" id="coverageStats"></div>
+    <div class="card">
+      <div class="card-head">
+        <h3>文献 × 字段</h3>
+        <span class="muted small" id="matrixCount"></span>
+      </div>
+      <div class="toolbar">
+        <input type="search" id="matrixSearch" placeholder="搜索标题/作者/证据文本..." oninput="renderEvidence()" aria-label="搜索证据矩阵">
+        <select id="themeFilter" onchange="renderEvidence()" aria-label="主题筛选"></select>
+        <select id="langFilter" onchange="renderEvidence()" aria-label="语言筛选"></select>
+        <select id="yearFilter" onchange="renderEvidence()" aria-label="年份筛选"></select>
+        <select id="verFilter" onchange="renderEvidence()" aria-label="校验状态筛选"></select>
+      </div>
+      <div class="table-wrap">
+        <table class="matrix-table">
+          <thead>
+            <tr>
+              <th style="width:190px">文献</th>
+              <th>研究问题</th>
+              <th>方法</th>
+              <th>样本 / 数据</th>
+              <th>主要结论</th>
+              <th>局限</th>
+              <th style="width:110px">校验</th>
+            </tr>
+          </thead>
+          <tbody id="matrixBody"></tbody>
+        </table>
+      </div>
+      <div class="notice statement" style="margin-top:12px">
+        证据状态：<span class="badge green">verified</span> 通过原文匹配，可支撑确定结论；<span class="badge amber">unverified</span> 仅作待核验线索；<span class="badge orange">user_edited</span> 表示人工改过抽取值，不作为 AI 证据。页码以 PDF 页序号为准。
+      </div>
+    </div>
+    <div class="panel-actions">
+      <button class="btn ghost" onclick="goStep(1)">上一步</button>
+      <div class="right"><button class="btn primary" onclick="goStep(3)">下一步：筛选缺口</button></div>
+    </div>
+  </section>
+
+  <!-- Step 3: Gaps -->
+  <section id="step-gaps" class="panel">
+    <div class="panel-head">
+      <h2>3. 四类研究缺口</h2>
+      <p>四类均评估；某类可以为 0，不得为凑类生成。每条缺口附证据、涉及文献、「为什么是缺口」与证据充足性。</p>
+    </div>
+    <div id="gapStatement" class="notice statement">缺口新颖性仅相对于本批文献，不构成全网查新；AI 生成内容需人工核验。</div>
+    <div id="gapBanner"></div>
+    <div class="toolbar">
+      <input type="search" id="gapSearch" placeholder="搜索缺口标题/描述/为什么..." oninput="renderGaps()" aria-label="搜索缺口">
+      <select id="gapTypeFilter" onchange="renderGaps()" aria-label="缺口类型筛选"></select>
+      <select id="gapStatusFilter" onchange="renderGaps()" aria-label="缺口状态筛选"></select>
+      <select id="gapSuffFilter" onchange="renderGaps()" aria-label="证据充足性筛选"></select>
+      <button class="btn ghost small" onclick="bulkSetGaps('accepted')">采纳当前筛选</button>
+      <button class="btn ghost small" onclick="bulkSetGaps('rejected')">剔除当前筛选</button>
+      <button class="btn ghost small" onclick="resetGapFilters()">重置筛选</button>
+    </div>
+    <div id="gapStats" class="coverage-grid" style="grid-template-columns:repeat(5,minmax(0,1fr))"></div>
+    <div id="gapList"></div>
+    <div class="panel-actions">
+      <button class="btn ghost" onclick="goStep(2)">上一步</button>
+      <div class="right">
+        <span id="gapNextHint" class="muted small"></span>
+        <button id="generateTopicsBtn" class="btn primary" onclick="generateTopics(false)">生成选题 →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 4: Topics -->
+  <section id="step-topics" class="panel">
+    <div class="panel-head">
+      <h2>4. 选题建议</h2>
+      <p>基于已采纳缺口生成 1–5 个选题（目标 3–5）。每个选题附证据、方法与数据线索、可行性与风险、与已有研究区别。</p>
+    </div>
+    <div id="topicStatement" class="notice statement">选题与缺口均为 AI 生成的研究辅助材料，需人工核验；新颖性仅相对于本批文献，不构成全网查新。</div>
+    <div id="topicBanner"></div>
+    <div class="toolbar">
+      <input type="search" id="topicSearch" placeholder="搜索选题..." oninput="renderTopics()" aria-label="搜索选题">
+      <select id="topicStatusFilter" onchange="renderTopics()" aria-label="选题状态筛选"></select>
+      <button id="regenerateBtn" class="btn ghost small" onclick="generateTopics(true)">重新生成（现有选题置为已过期）</button>
+    </div>
+    <div id="topicList"></div>
+    <div class="panel-actions">
+      <button class="btn ghost" onclick="goStep(3)">上一步</button>
+      <div class="right">
+        <span id="topicNextHint" class="muted small"></span>
+        <button class="btn primary" id="confirmBtn" onclick="confirmAndExport()">确认定稿并进入导出</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step 5: Export -->
+  <section id="step-export" class="panel">
+    <div class="panel-head">
+      <h2>5. 导出报告</h2>
+      <p>Markdown 报告包含缺口、选题、证据引文与位置、证据矩阵摘要、覆盖统计、失败与重复清单、学术诚信声明。</p>
+    </div>
+    <div id="exportStatus"></div>
+    <div class="export-grid" id="exportGrid">
+      <div class="card">
+        <div class="card-head"><h3>报告预览</h3><span class="badge blue" id="exportBadge">待生成</span></div>
+        <pre class="markdown" id="exportPreview">请先完成缺口与选题定稿。</pre>
+      </div>
+      <div class="card">
+        <h3>下载与声明</h3>
+        <div id="exportMeta" class="small muted"></div>
+        <div style="display:flex; flex-direction:column; gap:8px; margin-top:12px">
+          <button class="btn primary" id="downloadBtn" onclick="downloadMarkdown()" disabled>下载 Markdown</button>
+          <button class="btn ghost" id="copyBtn" onclick="copyMarkdown()" disabled>复制 Markdown</button>
+          <button class="btn ghost" onclick="goStep(4)">返回修改</button>
+        </div>
+        <div class="notice statement" style="margin-top:12px">本报告由 AI 生成，需人工核验；缺口新颖性仅相对于本批文献，不构成全网查新。</div>
+      </div>
+    </div>
+    <div class="panel-actions">
+      <button class="btn ghost" onclick="goStep(4)">上一步</button>
+      <div class="right"><button class="btn ghost" onclick="confirmReset()">重新开始</button></div>
+    </div>
+  </section>
+
+  <div class="footer">
+    研究缺口挖掘助手 MVP v0.5 · 本地运行 · 结果需人工核验 ·
+    <button class="inline-link" onclick="openHistory()">操作记录</button> ·
+    <button class="inline-link" onclick="openPrivacy()">数据处理说明</button>
+  </div>
+</div>
+
+<div id="modal" class="modal-backdrop hidden" onclick="if(event.target===this)closeModal()">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h3 id="modalTitle">提示</h3>
+      <button class="modal-close" onclick="closeModal()" aria-label="关闭">×</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>

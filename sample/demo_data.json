@@ -1,0 +1,1528 @@
+{
+ "version": "v0.1",
+ "generated_at": "2026-12-04",
+ "note": "内置演示数据：32 条示例（28 成功 + 2 重复 + 2 失败）、9 条缺口、选题模板；不解析正文、不调用模型。",
+ "papers": [
+  {
+   "ref": "P1",
+   "filename": "A1_郑世林等_生成式人工智能如何影响中国劳动力薪资.pdf",
+   "title": "生成式人工智能如何影响中国劳动力薪资",
+   "authors": "郑世林等",
+   "year": 2024,
+   "language": "中文",
+   "theme": "工资与收入",
+   "page_count": 24,
+   "size_bytes": 3210000,
+   "fields": {
+    "rq": {
+     "value": "生成式人工智能如何影响中国劳动力薪资？",
+     "quote": "生成式人工智能如何影响中国劳动力薪资？",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "职业暴露指数 + 省级面板回归",
+     "quote": "职业暴露指数 + 省级面板回归",
+     "page": 6,
+     "verified": true
+    },
+    "sample": {
+     "value": "2010–2022 年省级面板数据",
+     "quote": "2010–2022 年省级面板数据",
+     "page": 8,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "生成式 AI 对低技能岗位工资有负向影响，区域异质性明显。",
+     "quote": "生成式 AI 对低技能岗位工资有负向影响，区域异质性明显。",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "暴露指数为职业层面代理，缺少企业微观数据。",
+     "quote": "暴露指数为职业层面代理，缺少企业微观数据。",
+     "page": 21,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "P2",
+   "filename": "A3_李静等_智能化转型技能适配与就业结构分化.pdf",
+   "title": "智能化转型、技能适配与就业结构分化",
+   "authors": "李静等",
+   "year": 2023,
+   "language": "中文",
+   "theme": "技能结构",
+   "page_count": 22,
+   "size_bytes": 2850000,
+   "fields": {
+    "rq": {
+     "value": "智能化转型如何影响技能适配与就业结构？",
+     "quote": "智能化转型如何影响技能适配与就业结构？",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "企业调查 + 中介效应模型",
+     "quote": "企业调查 + 中介效应模型",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "制造业企业问卷（截面）",
+     "quote": "制造业企业问卷（截面）",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "技能适配在智能化转型与就业结构之间起中介作用。",
+     "quote": "技能适配在智能化转型与就业结构之间起中介作用。",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "截面数据，无法识别因果。",
+     "quote": "截面数据，无法识别因果。",
+     "page": 19,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "P3",
+   "filename": "B2_廖婉晴等_大语言模型对劳动力需求的影响.pdf",
+   "title": "大语言模型对劳动力需求的影响",
+   "authors": "廖婉晴等",
+   "year": 2024,
+   "language": "中文",
+   "theme": "就业与岗位",
+   "page_count": 21,
+   "size_bytes": 2480000,
+   "fields": {
+    "rq": {
+     "value": "大语言模型如何影响劳动力需求？",
+     "quote": "大语言模型如何影响劳动力需求？",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "在线招聘文本 + 暴露度测度",
+     "quote": "在线招聘文本 + 暴露度测度",
+     "page": 4,
+     "verified": true
+    },
+    "sample": {
+     "value": "招聘岗位广告数据",
+     "quote": "招聘岗位广告数据",
+     "page": 6,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "高技能专业岗位需求下降，低技能服务岗位需求上升。",
+     "quote": "高技能专业岗位需求下降，低技能服务岗位需求上升。",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "招聘广告不能代表实际雇佣。",
+     "quote": "招聘广告不能代表实际雇佣。",
+     "page": 18,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "P4",
+   "filename": "N03_生成式人工智能技术如何影响专业型工作_软件工程_2024.pdf",
+   "title": "生成式人工智能技术如何影响专业型工作：软件工程",
+   "authors": "N03 研究团队",
+   "year": 2024,
+   "language": "中文",
+   "theme": "就业与岗位",
+   "page_count": 26,
+   "size_bytes": 3520000,
+   "fields": {
+    "rq": {
+     "value": "生成式 AI 如何影响软件工程专业工作？",
+     "quote": "生成式 AI 如何影响软件工程专业工作？",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "任务分析 + 深度访谈",
+     "quote": "任务分析 + 深度访谈",
+     "page": 7,
+     "verified": true
+    },
+    "sample": {
+     "value": "软件工程师访谈样本",
+     "quote": "软件工程师访谈样本",
+     "page": 9,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "任务分解与协作模式发生变化，但岗位替代证据不足。",
+     "quote": "任务分解与协作模式发生变化，但岗位替代证据不足。",
+     "page": 16,
+     "verified": true
+    },
+    "limitation": {
+     "value": "样本较小，行业单一。",
+     "quote": "样本较小，行业单一。",
+     "page": 22,
+     "verified": false
+    }
+   }
+  },
+  {
+   "ref": "P5",
+   "filename": "N10_工业机器人与结构性就业变化_职业和任务的视角_2025.pdf",
+   "title": "工业机器人与结构性就业变化：职业和任务的视角",
+   "authors": "N10 研究团队",
+   "year": 2025,
+   "language": "中文",
+   "theme": "技能结构",
+   "page_count": 27,
+   "size_bytes": 3860000,
+   "fields": {
+    "rq": {
+     "value": "工业机器人如何影响职业与任务结构？",
+     "quote": "工业机器人如何影响职业与任务结构？",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "任务模型 + 职业层面数据",
+     "quote": "任务模型 + 职业层面数据",
+     "page": 6,
+     "verified": true
+    },
+    "sample": {
+     "value": "职业层面就业数据",
+     "quote": "职业层面就业数据",
+     "page": 8,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "常规任务岗位减少，非常规认知任务岗位增加。",
+     "quote": "常规任务岗位减少，非常规认知任务岗位增加。",
+     "page": 17,
+     "verified": true
+    },
+    "limitation": {
+     "value": "任务分类标准不统一。",
+     "quote": "任务分类标准不统一。",
+     "page": 23,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "P6",
+   "filename": "N17_大语言模型冲击与高等教育远期暴露率_2026.pdf",
+   "title": "大语言模型冲击与高等教育远期暴露率",
+   "authors": "N17 研究团队",
+   "year": 2026,
+   "language": "中文",
+   "theme": "教育与暴露",
+   "page_count": 24,
+   "size_bytes": 2980000,
+   "fields": {
+    "rq": {
+     "value": "LLM 冲击如何影响高等教育专业暴露率？",
+     "quote": "LLM 冲击如何影响高等教育专业暴露率？",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "暴露率测度 + 满意度调查",
+     "quote": "暴露率测度 + 满意度调查",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "高校毕业生调查",
+     "quote": "高校毕业生调查",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "高暴露专业就业满意度下降。",
+     "quote": "高暴露专业就业满意度下降。",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "地区异质性未覆盖。",
+     "quote": "地区异质性未覆盖。",
+     "page": 20,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "P7",
+   "filename": "W01_Brynjolfsson等_Canaries_in_the_Coal_Mine_2025.pdf",
+   "title": "Canaries in the Coal Mine: Generative AI and Workers",
+   "authors": "Brynjolfsson et al.",
+   "year": 2025,
+   "language": "英文",
+   "theme": "工资与收入",
+   "page_count": 28,
+   "size_bytes": 4120000,
+   "fields": {
+    "rq": {
+     "value": "How does generative AI affect worker productivity and wages?",
+     "quote": "How does generative AI affect worker productivity and wages?",
+     "page": 4,
+     "verified": true
+    },
+    "method": {
+     "value": "Field experiment + task-level data",
+     "quote": "Field experiment + task-level data",
+     "page": 9,
+     "verified": true
+    },
+    "sample": {
+     "value": "Customer support workers in one firm",
+     "quote": "Customer support workers in one firm",
+     "page": 11,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "AI assistance raises productivity for novice workers; wage effects are heterogeneous.",
+     "quote": "AI assistance raises productivity for novice workers; wage effects are heterogeneous.",
+     "page": 18,
+     "verified": true
+    },
+    "limitation": {
+     "value": "Single firm, short period.",
+     "quote": "Single firm, short period.",
+     "page": 24,
+     "verified": false
+    }
+   }
+  },
+  {
+   "ref": "P8",
+   "filename": "W08_Acemoglu等_AI_and_Jobs_Evidence_from_Online_Vacancies_NBER28257_2020.pdf",
+   "title": "AI and Jobs: Evidence from Online Vacancies",
+   "authors": "Acemoglu et al.",
+   "year": 2020,
+   "language": "英文",
+   "theme": "就业与岗位",
+   "page_count": 25,
+   "size_bytes": 3560000,
+   "fields": {
+    "rq": {
+     "value": "How does AI exposure affect online vacancies?",
+     "quote": "How does AI exposure affect online vacancies?",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "Online vacancy data + exposure measures",
+     "quote": "Online vacancy data + exposure measures",
+     "page": 8,
+     "verified": true
+    },
+    "sample": {
+     "value": "US online job postings",
+     "quote": "US online job postings",
+     "page": 10,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "AI-exposed establishments reduce hiring, especially non-AI roles.",
+     "quote": "AI-exposed establishments reduce hiring, especially non-AI roles.",
+     "page": 17,
+     "verified": true
+    },
+    "limitation": {
+     "value": "Online vacancies may not represent all hiring.",
+     "quote": "Online vacancies may not represent all hiring.",
+     "page": 23,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N05",
+   "filename": "N05_人工智能企业市场势力与劳动收入份额_2025.pdf",
+   "title": "人工智能企业市场势力与劳动收入份额",
+   "authors": "N05 研究团队",
+   "year": 2025,
+   "language": "中文",
+   "theme": "收入分配",
+   "page_count": 24,
+   "size_bytes": 2000000,
+   "fields": {
+    "rq": {
+     "value": "本文研究人工智能企业市场势力对劳动收入份额的影响如何影响劳动收入份额。",
+     "quote": "本文研究人工智能企业市场势力对劳动收入份额的影响如何影响劳动收入份额。",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "构建行业面板，采用双重差分与工具变量识别。",
+     "quote": "构建行业面板，采用双重差分与工具变量识别。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本为省级—行业层面面板数据。",
+     "quote": "样本为省级—行业层面面板数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "quote": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "行业口径调整可能影响跨期可比性。",
+     "quote": "行业口径调整可能影响跨期可比性。",
+     "page": 19,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N06",
+   "filename": "N06_积极应对人工智能的就业冲击_2025.pdf",
+   "title": "积极应对人工智能的就业冲击",
+   "authors": "N06 研究团队",
+   "year": 2025,
+   "language": "中文",
+   "theme": "就业与岗位",
+   "page_count": 24,
+   "size_bytes": 2037000,
+   "fields": {
+    "rq": {
+     "value": "本文考察积极就业政策应对人工智能冲击的效果对劳动力需求与岗位结构的影响。",
+     "quote": "本文考察积极就业政策应对人工智能冲击的效果对劳动力需求与岗位结构的影响。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "基于招聘文本与地区面板进行暴露度测度。",
+     "quote": "基于招聘文本与地区面板进行暴露度测度。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本包含在线招聘广告与地区就业数据。",
+     "quote": "样本包含在线招聘广告与地区就业数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，高暴露岗位需求下降，低暴露服务岗位需求相对上升。",
+     "quote": "研究发现，高暴露岗位需求下降，低暴露服务岗位需求相对上升。",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "招聘广告不能完全代表实际雇佣。",
+     "quote": "招聘广告不能完全代表实际雇佣。",
+     "page": 20,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N07",
+   "filename": "N07_数据要素生成式人工智能与居民就业_2025.pdf",
+   "title": "数据要素、生成式人工智能与居民就业",
+   "authors": "N07 研究团队",
+   "year": 2025,
+   "language": "中文",
+   "theme": "就业与岗位",
+   "page_count": 24,
+   "size_bytes": 2074000,
+   "fields": {
+    "rq": {
+     "value": "本文考察数据要素与生成式人工智能对居民就业的联合影响对劳动力需求与岗位结构的影响。",
+     "quote": "本文考察数据要素与生成式人工智能对居民就业的联合影响对劳动力需求与岗位结构的影响。",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "基于招聘文本与地区面板进行暴露度测度。",
+     "quote": "基于招聘文本与地区面板进行暴露度测度。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本包含在线招聘广告与地区就业数据。",
+     "quote": "样本包含在线招聘广告与地区就业数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，高暴露岗位需求下降，低暴露服务岗位需求相对上升。",
+     "quote": "研究发现，高暴露岗位需求下降，低暴露服务岗位需求相对上升。",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "招聘广告不能完全代表实际雇佣。",
+     "quote": "招聘广告不能完全代表实际雇佣。",
+     "page": 21,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N09",
+   "filename": "N09_人工智能发展如何影响劳动技能溢价_2026.pdf",
+   "title": "人工智能发展如何影响劳动技能溢价",
+   "authors": "N09 研究团队",
+   "year": 2026,
+   "language": "中文",
+   "theme": "技能结构",
+   "page_count": 24,
+   "size_bytes": 2111000,
+   "fields": {
+    "rq": {
+     "value": "本文分析人工智能发展对劳动技能溢价的影响对技能结构与技能溢价的影响。",
+     "quote": "本文分析人工智能发展对劳动技能溢价的影响对技能结构与技能溢价的影响。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "使用职业任务数据与工资方程进行分解。",
+     "quote": "使用职业任务数据与工资方程进行分解。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本覆盖多行业职业与劳动者微观数据。",
+     "quote": "样本覆盖多行业职业与劳动者微观数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，技能溢价随任务可自动化程度上升而扩大。",
+     "quote": "研究发现，技能溢价随任务可自动化程度上升而扩大。",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "任务分类标准尚不统一，测量误差难以完全排除。",
+     "quote": "任务分类标准尚不统一，测量误差难以完全排除。",
+     "page": 22,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N11",
+   "filename": "N11_机器人应用人机适配与工资效应_2024.pdf",
+   "title": "机器人应用、人机适配与工资效应",
+   "authors": "N11 研究团队",
+   "year": 2024,
+   "language": "中文",
+   "theme": "工资与收入",
+   "page_count": 24,
+   "size_bytes": 2148000,
+   "fields": {
+    "rq": {
+     "value": "本文考察机器人应用与人机适配的工资效应对劳动者工资的影响。",
+     "quote": "本文考察机器人应用与人机适配的工资效应对劳动者工资的影响。",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "使用地区—企业面板数据与双向固定效应模型进行估计。",
+     "quote": "使用地区—企业面板数据与双向固定效应模型进行估计。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本覆盖制造业与服务业劳动者，时间跨度为 2015–2024 年。",
+     "quote": "样本覆盖制造业与服务业劳动者，时间跨度为 2015–2024 年。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，技术冲击对工资的影响存在明显的技能与区域异质性。",
+     "quote": "研究发现，技术冲击对工资的影响存在明显的技能与区域异质性。",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "工资测量依赖调查数据，可能存在报告偏差。",
+     "quote": "工资测量依赖调查数据，可能存在报告偏差。",
+     "page": 19,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N12",
+   "filename": "N12_机器人应用企业规模分化与劳动收入份额_2024.pdf",
+   "title": "机器人应用、企业规模分化与劳动收入份额",
+   "authors": "N12 研究团队",
+   "year": 2024,
+   "language": "中文",
+   "theme": "收入分配",
+   "page_count": 24,
+   "size_bytes": 2185000,
+   "fields": {
+    "rq": {
+     "value": "本文研究机器人应用与企业规模分化对劳动收入份额的影响如何影响劳动收入份额。",
+     "quote": "本文研究机器人应用与企业规模分化对劳动收入份额的影响如何影响劳动收入份额。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "构建行业面板，采用双重差分与工具变量识别。",
+     "quote": "构建行业面板，采用双重差分与工具变量识别。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本为省级—行业层面面板数据。",
+     "quote": "样本为省级—行业层面面板数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "quote": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "行业口径调整可能影响跨期可比性。",
+     "quote": "行业口径调整可能影响跨期可比性。",
+     "page": 20,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N13",
+   "filename": "N13_劳动保护特定技能依赖与工业机器人兴起_2023.pdf",
+   "title": "劳动保护、特定技能依赖与工业机器人兴起",
+   "authors": "N13 研究团队",
+   "year": 2023,
+   "language": "中文",
+   "theme": "就业与岗位",
+   "page_count": 24,
+   "size_bytes": 2222000,
+   "fields": {
+    "rq": {
+     "value": "本文考察劳动保护与特定技能依赖对工业机器人兴起的影响对劳动力需求与岗位结构的影响。",
+     "quote": "本文考察劳动保护与特定技能依赖对工业机器人兴起的影响对劳动力需求与岗位结构的影响。",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "基于招聘文本与地区面板进行暴露度测度。",
+     "quote": "基于招聘文本与地区面板进行暴露度测度。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本包含在线招聘广告与地区就业数据。",
+     "quote": "样本包含在线招聘广告与地区就业数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，高暴露岗位需求下降，低暴露服务岗位需求相对上升。",
+     "quote": "研究发现，高暴露岗位需求下降，低暴露服务岗位需求相对上升。",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "招聘广告不能完全代表实际雇佣。",
+     "quote": "招聘广告不能完全代表实际雇佣。",
+     "page": 21,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N14",
+   "filename": "N14_人机之间_机器人兴起对中国劳动者收入的影响_2023.pdf",
+   "title": "人机之间：机器人兴起对中国劳动者收入的影响",
+   "authors": "N14 研究团队",
+   "year": 2023,
+   "language": "中文",
+   "theme": "工资与收入",
+   "page_count": 24,
+   "size_bytes": 2259000,
+   "fields": {
+    "rq": {
+     "value": "本文考察机器人兴起对中国劳动者收入的影响对劳动者工资的影响。",
+     "quote": "本文考察机器人兴起对中国劳动者收入的影响对劳动者工资的影响。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "使用地区—企业面板数据与双向固定效应模型进行估计。",
+     "quote": "使用地区—企业面板数据与双向固定效应模型进行估计。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本覆盖制造业与服务业劳动者，时间跨度为 2015–2024 年。",
+     "quote": "样本覆盖制造业与服务业劳动者，时间跨度为 2015–2024 年。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，技术冲击对工资的影响存在明显的技能与区域异质性。",
+     "quote": "研究发现，技术冲击对工资的影响存在明显的技能与区域异质性。",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "工资测量依赖调查数据，可能存在报告偏差。",
+     "quote": "工资测量依赖调查数据，可能存在报告偏差。",
+     "page": 22,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N16",
+   "filename": "N16_自动化的制造业劳动收入份额效应_2026.pdf",
+   "title": "自动化的制造业劳动收入份额效应",
+   "authors": "N16 研究团队",
+   "year": 2026,
+   "language": "中文",
+   "theme": "收入分配",
+   "page_count": 24,
+   "size_bytes": 2296000,
+   "fields": {
+    "rq": {
+     "value": "本文研究自动化对制造业劳动收入份额的影响如何影响劳动收入份额。",
+     "quote": "本文研究自动化对制造业劳动收入份额的影响如何影响劳动收入份额。",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "构建行业面板，采用双重差分与工具变量识别。",
+     "quote": "构建行业面板，采用双重差分与工具变量识别。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本为省级—行业层面面板数据。",
+     "quote": "样本为省级—行业层面面板数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "quote": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "行业口径调整可能影响跨期可比性。",
+     "quote": "行业口径调整可能影响跨期可比性。",
+     "page": 19,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N18",
+   "filename": "N18_工业智能化与收入分配格局演变_2026.pdf",
+   "title": "工业智能化与收入分配格局演变",
+   "authors": "N18 研究团队",
+   "year": 2026,
+   "language": "中文",
+   "theme": "收入分配",
+   "page_count": 24,
+   "size_bytes": 2333000,
+   "fields": {
+    "rq": {
+     "value": "本文研究工业智能化与收入分配格局的演变如何影响劳动收入份额。",
+     "quote": "本文研究工业智能化与收入分配格局的演变如何影响劳动收入份额。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "构建行业面板，采用双重差分与工具变量识别。",
+     "quote": "构建行业面板，采用双重差分与工具变量识别。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本为省级—行业层面面板数据。",
+     "quote": "样本为省级—行业层面面板数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "quote": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "行业口径调整可能影响跨期可比性。",
+     "quote": "行业口径调整可能影响跨期可比性。",
+     "page": 20,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N19",
+   "filename": "N19_企业智能化转型内生技术创新与技能溢价_2025.pdf",
+   "title": "企业智能化转型、内生技术创新与技能溢价",
+   "authors": "N19 研究团队",
+   "year": 2025,
+   "language": "中文",
+   "theme": "技能结构",
+   "page_count": 24,
+   "size_bytes": 2370000,
+   "fields": {
+    "rq": {
+     "value": "本文分析企业智能化转型与技能溢价对技能结构与技能溢价的影响。",
+     "quote": "本文分析企业智能化转型与技能溢价对技能结构与技能溢价的影响。",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "使用职业任务数据与工资方程进行分解。",
+     "quote": "使用职业任务数据与工资方程进行分解。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本覆盖多行业职业与劳动者微观数据。",
+     "quote": "样本覆盖多行业职业与劳动者微观数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，技能溢价随任务可自动化程度上升而扩大。",
+     "quote": "研究发现，技能溢价随任务可自动化程度上升而扩大。",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "任务分类标准尚不统一，测量误差难以完全排除。",
+     "quote": "任务分类标准尚不统一，测量误差难以完全排除。",
+     "page": 21,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N20",
+   "filename": "N20_工业智能化劳动力技能结构与行业收入差距_2025.pdf",
+   "title": "工业智能化、劳动力技能结构与行业收入差距",
+   "authors": "N20 研究团队",
+   "year": 2025,
+   "language": "中文",
+   "theme": "技能结构",
+   "page_count": 24,
+   "size_bytes": 2407000,
+   "fields": {
+    "rq": {
+     "value": "本文分析工业智能化对行业收入差距的影响对技能结构与技能溢价的影响。",
+     "quote": "本文分析工业智能化对行业收入差距的影响对技能结构与技能溢价的影响。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "使用职业任务数据与工资方程进行分解。",
+     "quote": "使用职业任务数据与工资方程进行分解。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本覆盖多行业职业与劳动者微观数据。",
+     "quote": "样本覆盖多行业职业与劳动者微观数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，技能溢价随任务可自动化程度上升而扩大。",
+     "quote": "研究发现，技能溢价随任务可自动化程度上升而扩大。",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "任务分类标准尚不统一，测量误差难以完全排除。",
+     "quote": "任务分类标准尚不统一，测量误差难以完全排除。",
+     "page": 22,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N21",
+   "filename": "N21_自动化能否导致企业生产率增长与分化_2024.pdf",
+   "title": "自动化能否导致企业生产率增长与分化",
+   "authors": "N21 研究团队",
+   "year": 2024,
+   "language": "中文",
+   "theme": "生产率与企业",
+   "page_count": 24,
+   "size_bytes": 2444000,
+   "fields": {
+    "rq": {
+     "value": "本文考察自动化对企业生产率增长与分化的影响对企业生产率与市场分化的影响。",
+     "quote": "本文考察自动化对企业生产率增长与分化的影响对企业生产率与市场分化的影响。",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "采用企业层面面板与生产率分解。",
+     "quote": "采用企业层面面板与生产率分解。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本为企业层面微观数据。",
+     "quote": "样本为企业层面微观数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，自动化提升了生产率，但企业间分化加剧。",
+     "quote": "研究发现，自动化提升了生产率，但企业间分化加剧。",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "企业样本的代表性与退出偏误需要进一步处理。",
+     "quote": "企业样本的代表性与退出偏误需要进一步处理。",
+     "page": 19,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N22",
+   "filename": "N22_工业机器人应用超级明星企业与劳动收入份额_2024.pdf",
+   "title": "工业机器人应用、超级明星企业与劳动收入份额",
+   "authors": "N22 研究团队",
+   "year": 2024,
+   "language": "中文",
+   "theme": "收入分配",
+   "page_count": 24,
+   "size_bytes": 2481000,
+   "fields": {
+    "rq": {
+     "value": "本文研究工业机器人应用与超级明星企业对劳动收入份额的影响如何影响劳动收入份额。",
+     "quote": "本文研究工业机器人应用与超级明星企业对劳动收入份额的影响如何影响劳动收入份额。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "构建行业面板，采用双重差分与工具变量识别。",
+     "quote": "构建行业面板，采用双重差分与工具变量识别。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本为省级—行业层面面板数据。",
+     "quote": "样本为省级—行业层面面板数据。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "quote": "研究发现，智能化应用总体降低了劳动收入份额，但企业规模与所有制差异显著。",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "行业口径调整可能影响跨期可比性。",
+     "quote": "行业口径调整可能影响跨期可比性。",
+     "page": 20,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "W03",
+   "filename": "W03_Still Waters: The Labor Market During AI Diffusion_2026.pdf",
+   "title": "Still Waters: The Labor Market During AI Diffusion",
+   "authors": "Humlum & Vestergaard",
+   "year": 2026,
+   "language": "英文",
+   "theme": "就业与岗位",
+   "page_count": 24,
+   "size_bytes": 2518000,
+   "fields": {
+    "rq": {
+     "value": "This paper examines how the 'still waters' of the labor market during AI diffusion affects labor demand and job structure.",
+     "quote": "This paper examines how the 'still waters' of the labor market during AI diffusion affects labor demand and job structure.",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "We combine exposure measures with panel regressions and task-level data.",
+     "quote": "We combine exposure measures with panel regressions and task-level data.",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "The sample covers online vacancies and regional labor market data.",
+     "quote": "The sample covers online vacancies and regional labor market data.",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "quote": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "Vacancy data may not fully represent actual hiring.",
+     "quote": "Vacancy data may not fully represent actual hiring.",
+     "page": 21,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "W04",
+   "filename": "W04_AI and Jobs: A Review of the Evidence_2025.pdf",
+   "title": "AI and Jobs: A Review of the Evidence",
+   "authors": "del Río-Chanona et al.",
+   "year": 2025,
+   "language": "英文",
+   "theme": "就业与岗位",
+   "page_count": 24,
+   "size_bytes": 2555000,
+   "fields": {
+    "rq": {
+     "value": "This paper examines how the evidence on AI and jobs affects labor demand and job structure.",
+     "quote": "This paper examines how the evidence on AI and jobs affects labor demand and job structure.",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "We combine exposure measures with panel regressions and task-level data.",
+     "quote": "We combine exposure measures with panel regressions and task-level data.",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "The sample covers online vacancies and regional labor market data.",
+     "quote": "The sample covers online vacancies and regional labor market data.",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "quote": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "Vacancy data may not fully represent actual hiring.",
+     "quote": "Vacancy data may not fully represent actual hiring.",
+     "page": 22,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "W09",
+   "filename": "W09_Disruption without Dividend: AI and Labor Markets_2026.pdf",
+   "title": "Disruption without Dividend: AI and Labor Markets",
+   "authors": "Gmyrek et al.",
+   "year": 2026,
+   "language": "英文",
+   "theme": "就业与岗位",
+   "page_count": 24,
+   "size_bytes": 2592000,
+   "fields": {
+    "rq": {
+     "value": "This paper examines how AI diffusion and labor market disruption affects labor demand and job structure.",
+     "quote": "This paper examines how AI diffusion and labor market disruption affects labor demand and job structure.",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "We combine exposure measures with panel regressions and task-level data.",
+     "quote": "We combine exposure measures with panel regressions and task-level data.",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "The sample covers online vacancies and regional labor market data.",
+     "quote": "The sample covers online vacancies and regional labor market data.",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "quote": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "Vacancy data may not fully represent actual hiring.",
+     "quote": "Vacancy data may not fully represent actual hiring.",
+     "page": 19,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "W10",
+   "filename": "W10_Generative AI and Jobs: A Refined Global Exposure Index_2025.pdf",
+   "title": "Generative AI and Jobs: A Refined Global Exposure Index",
+   "authors": "ILO Research Team",
+   "year": 2025,
+   "language": "英文",
+   "theme": "教育与暴露",
+   "page_count": 24,
+   "size_bytes": 2629000,
+   "fields": {
+    "rq": {
+     "value": "This paper measures a refined global exposure index for generative AI and its implications for occupational exposure.",
+     "quote": "This paper measures a refined global exposure index for generative AI and its implications for occupational exposure.",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "We construct a refined exposure index and compare occupational categories.",
+     "quote": "We construct a refined exposure index and compare occupational categories.",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "The sample covers occupations across 30 countries.",
+     "quote": "The sample covers occupations across 30 countries.",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "We find that generative AI exposure is concentrated in high-skill service occupations.",
+     "quote": "We find that generative AI exposure is concentrated in high-skill service occupations.",
+     "page": 15,
+     "verified": true
+    },
+    "limitation": {
+     "value": "Cross-country task comparability remains limited.",
+     "quote": "Cross-country task comparability remains limited.",
+     "page": 20,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "W11",
+   "filename": "W11_Generative AI and Jobs: A Global Analysis_2023.pdf",
+   "title": "Generative AI and Jobs: A Global Analysis",
+   "authors": "ILO Research Team",
+   "year": 2023,
+   "language": "英文",
+   "theme": "就业与岗位",
+   "page_count": 24,
+   "size_bytes": 2666000,
+   "fields": {
+    "rq": {
+     "value": "This paper examines how generative AI exposure across occupations worldwide affects labor demand and job structure.",
+     "quote": "This paper examines how generative AI exposure across occupations worldwide affects labor demand and job structure.",
+     "page": 2,
+     "verified": true
+    },
+    "method": {
+     "value": "We combine exposure measures with panel regressions and task-level data.",
+     "quote": "We combine exposure measures with panel regressions and task-level data.",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "The sample covers online vacancies and regional labor market data.",
+     "quote": "The sample covers online vacancies and regional labor market data.",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "quote": "We find that AI-exposed jobs experience lower demand, with heterogeneous effects across tasks.",
+     "page": 13,
+     "verified": true
+    },
+    "limitation": {
+     "value": "Vacancy data may not fully represent actual hiring.",
+     "quote": "Vacancy data may not fully represent actual hiring.",
+     "page": 21,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "N36",
+   "filename": "N36_机器人使用如何塑造劳动力市场的性别差异_2025.pdf",
+   "title": "机器人使用如何塑造劳动力市场的性别差异",
+   "authors": "N36 研究团队",
+   "year": 2025,
+   "language": "中文",
+   "theme": "性别差异",
+   "page_count": 24,
+   "size_bytes": 2703000,
+   "fields": {
+    "rq": {
+     "value": "本文研究机器人使用对劳动力市场性别差异的影响对劳动力市场性别差异的影响。",
+     "quote": "本文研究机器人使用对劳动力市场性别差异的影响对劳动力市场性别差异的影响。",
+     "page": 3,
+     "verified": true
+    },
+    "method": {
+     "value": "使用职业任务属性与性别工资差异分解。",
+     "quote": "使用职业任务属性与性别工资差异分解。",
+     "page": 5,
+     "verified": true
+    },
+    "sample": {
+     "value": "样本覆盖制造业与服务业劳动者。",
+     "quote": "样本覆盖制造业与服务业劳动者。",
+     "page": 7,
+     "verified": true
+    },
+    "conclusion": {
+     "value": "研究发现，技术应用通过任务重组扩大了部分职业的性别差异。",
+     "quote": "研究发现，技术应用通过任务重组扩大了部分职业的性别差异。",
+     "page": 14,
+     "verified": true
+    },
+    "limitation": {
+     "value": "性别差异的多重机制尚未完全识别。",
+     "quote": "性别差异的多重机制尚未完全识别。",
+     "page": 22,
+     "verified": true
+    }
+   }
+  },
+  {
+   "ref": "D1",
+   "filename": "A1_郑世林等_生成式人工智能如何影响中国劳动力薪资_副本.pdf",
+   "title": "生成式人工智能如何影响中国劳动力薪资（副本）",
+   "authors": "郑世林等",
+   "year": 2024,
+   "language": "中文",
+   "theme": "工资与收入",
+   "status": "duplicate",
+   "duplicate_of": "P1"
+  },
+  {
+   "ref": "D2",
+   "filename": "W01_Brynjolfsson等_Canaries_in_the_Coal_Mine_2025_副本.pdf",
+   "title": "Canaries in the Coal Mine: Generative AI and Workers（副本）",
+   "authors": "Brynjolfsson et al.",
+   "year": 2025,
+   "language": "英文",
+   "theme": "工资与收入",
+   "status": "duplicate",
+   "duplicate_of": "P7"
+  },
+  {
+   "ref": "F1",
+   "filename": "N99_加密样本.pdf",
+   "title": "加密样本（演示）",
+   "authors": "—",
+   "year": 2024,
+   "language": "中文",
+   "theme": "其他",
+   "status": "failed",
+   "error": "文件加密，无法解析"
+  },
+  {
+   "ref": "F2",
+   "filename": "W99_扫描样本.pdf",
+   "title": "扫描样本（演示）",
+   "authors": "—",
+   "year": 2023,
+   "language": "中文",
+   "theme": "其他",
+   "status": "failed",
+   "error": "未检测到可提取文本（扫描件）"
+  }
+ ],
+ "gaps": [
+  {
+   "type": "conflict",
+   "title": "生成式 AI 对低技能岗位工资的影响方向不一致",
+   "description": "郑世林等（2024）报告负向影响；Brynjolfsson 等（2025）报告新手生产力提升与工资异质性，二者对低技能岗位的结论不一致。",
+   "paper_refs": [
+    "P1",
+    "P7"
+   ],
+   "evidence_refs": [
+    [
+     "P1",
+     "conclusion"
+    ],
+    [
+     "P7",
+     "conclusion"
+    ]
+   ],
+   "why_gap": "两篇文献的样本、任务暴露测量与工资指标不同，结论方向尚未收敛。",
+   "novelty_risk": "repeat",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "生成式人工智能对低技能劳动者工资的异质性影响：基于任务暴露的再检验",
+    "question": "在不同任务暴露与技能水平下，生成式 AI 对低技能劳动者工资的影响是否一致？",
+    "methodClues": "任务级暴露度 + 企业/地区面板 + 异质性分析",
+    "dataClues": "招聘数据、工资调查、企业微观数据",
+    "feasibility": "中等：需补充企业微观样本",
+    "risks": "暴露度测量误差、样本选择偏差",
+    "difference": "把任务暴露与工资异质性结合，区分短期与中期效应"
+   }
+  },
+  {
+   "type": "conflict",
+   "title": "LLM 对高技能专业岗位的替代效应存在分歧",
+   "description": "廖婉晴等（2024）发现高技能专业岗位需求下降；N03 研究团队（2024）认为岗位替代证据不足，更多是任务重组。",
+   "paper_refs": [
+    "P3",
+    "P4"
+   ],
+   "evidence_refs": [
+    [
+     "P3",
+     "conclusion"
+    ],
+    [
+     "P4",
+     "conclusion"
+    ]
+   ],
+   "why_gap": "招聘需求与访谈证据的测量层面不同，替代与重组尚未区分。",
+   "novelty_risk": "repeat",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "大语言模型冲击下专业型工作的替代边界：软件工程与知识服务比较",
+    "question": "LLM 在何种任务组合下替代专业岗位，何时只是重组任务？",
+    "methodClues": "任务分解 + 招聘/访谈混合方法",
+    "dataClues": "招聘广告、访谈、任务日志",
+    "feasibility": "中等：需补充任务日志",
+    "risks": "行业差异、样本较小",
+    "difference": "区分替代与任务重组，比较两个专业服务行业"
+   }
+  },
+  {
+   "type": "method",
+   "title": "暴露指数难以支持任务级因果识别",
+   "description": "郑世林等（2024）与 N10 研究团队（2025）均使用职业/任务层面暴露指数，难以识别任务级因果效应。",
+   "paper_refs": [
+    "P1",
+    "P5",
+    "P8"
+   ],
+   "evidence_refs": [
+    [
+     "P1",
+     "method"
+    ],
+    [
+     "P5",
+     "limitation"
+    ]
+   ],
+   "why_gap": "暴露指数是代理变量，任务分类标准不统一，存在测量误差。",
+   "novelty_risk": "new",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "从暴露指数到任务级因果识别：AI 就业影响的测量改进",
+    "question": "如何构建可因果识别的任务级 AI 暴露指标？",
+    "methodClues": "任务分类 + 工具变量/双重差分 + 测量误差校正",
+    "dataClues": "职业任务数据、企业采用数据",
+    "feasibility": "中低：需要新数据",
+    "risks": "数据获取难、识别假设强",
+    "difference": "把测量问题作为核心贡献，而非仅更换数据"
+   }
+  },
+  {
+   "type": "method",
+   "title": "招聘文本与调查数据存在测量误差",
+   "description": "廖婉晴等（2024）使用招聘广告，N17 研究团队（2026）使用满意度调查，二者都可能偏离实际雇佣与能力变化。",
+   "paper_refs": [
+    "P3",
+    "P6"
+   ],
+   "evidence_refs": [
+    [
+     "P3",
+     "limitation"
+    ],
+    [
+     "P6",
+     "limitation"
+    ]
+   ],
+   "why_gap": "招聘广告不等于实际雇佣，满意度不等于技能变化。",
+   "novelty_risk": "new",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "AI 暴露测量中的文本与调查偏差：多源数据交叉验证",
+    "question": "招聘文本、调查与行政数据在 AI 暴露测量上的一致性与偏差如何？",
+    "methodClues": "多源数据交叉验证 + 测量误差模型",
+    "dataClues": "招聘、调查、行政数据",
+    "feasibility": "中等：需数据匹配",
+    "risks": "数据匹配难、口径差异",
+    "difference": "把测量偏差本身作为研究对象"
+   }
+  },
+  {
+   "type": "sample",
+   "title": "服务业与平台就业者样本不足",
+   "description": "现有样本集中在制造业与单一企业，服务业/平台就业者覆盖不足。Brynjolfsson 等（2025）的局限也说明了单一企业样本的限制。",
+   "paper_refs": [
+    "P3",
+    "P7"
+   ],
+   "evidence_refs": [
+    [
+     "P3",
+     "sample"
+    ],
+    [
+     "P7",
+     "limitation"
+    ]
+   ],
+   "why_gap": "廖婉晴等使用招聘数据，Brynjolfsson 等使用单一企业实验；服务业与平台样本缺失。",
+   "novelty_risk": "new",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "服务业与平台就业者的 AI 暴露与就业质量：补充样本与测量",
+    "question": "服务业/平台就业者的 AI 暴露如何影响就业质量与工资？",
+    "methodClues": "平台数据 + 问卷调查 + 对比分析",
+    "dataClues": "平台就业数据、问卷",
+    "feasibility": "中等：平台数据授权",
+    "risks": "样本代表性、平台数据授权",
+    "difference": "补足服务业/平台样本"
+   }
+  },
+  {
+   "type": "sample",
+   "title": "县域与中小企业样本覆盖不足",
+   "description": "李静等（2023）的企业调查与 N10 研究团队（2025）的职业数据缺少县域中小企业样本。",
+   "paper_refs": [
+    "P2",
+    "P5"
+   ],
+   "evidence_refs": [
+    [
+     "P2",
+     "sample"
+    ]
+   ],
+   "why_gap": "现有企业调查与职业数据对县域中小企业覆盖不足。",
+   "novelty_risk": "new",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "县域中小企业的智能化转型与就业结构：补充样本研究",
+    "question": "县域中小企业的 AI/智能化采用如何影响就业结构？",
+    "methodClues": "县域企业调查 + 多案例比较",
+    "dataClues": "县域企业问卷、访谈",
+    "feasibility": "中等：样本获取",
+    "risks": "地方差异、样本获取",
+    "difference": "聚焦县域中小企业"
+   }
+  },
+  {
+   "type": "sample",
+   "title": "高等教育暴露率的地区异质性未覆盖",
+   "description": "N17 研究团队（2026）的暴露率测度未覆盖地区异质性。",
+   "paper_refs": [
+    "P6"
+   ],
+   "evidence_refs": [
+    [
+     "P6",
+     "limitation"
+    ]
+   ],
+   "why_gap": "调查样本未按地区分层，地区差异未检验。",
+   "novelty_risk": "new",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "高等教育 AI 暴露率的地区异质性：测度与就业后果",
+    "question": "不同地区高校专业的 AI 暴露率如何差异，如何影响就业？",
+    "methodClues": "地区分层暴露率 + 就业数据",
+    "dataClues": "高校专业数据、就业调查",
+    "feasibility": "中等：地区数据口径",
+    "risks": "地区数据口径不一致",
+    "difference": "地区异质性视角"
+   }
+  },
+  {
+   "type": "mechanism",
+   "title": "技能适配的中介机制尚未检验",
+   "description": "李静等（2023）提到技能适配，N10 研究团队（2025）提到任务重构，但均未做正式中介检验。",
+   "paper_refs": [
+    "P2",
+    "P5"
+   ],
+   "evidence_refs": [
+    [
+     "P2",
+     "conclusion"
+    ],
+    [
+     "P5",
+     "conclusion"
+    ]
+   ],
+   "why_gap": "技能适配/任务重构被描述，但未作为中介机制检验。",
+   "novelty_risk": "new",
+   "sufficiency": "sufficient",
+   "topic": {
+    "title": "技能适配视角下 AI 影响就业结构的中介机制",
+    "question": "技能适配是否在 AI 暴露与就业结构之间起中介作用？",
+    "methodClues": "中介模型 + 面板/调查数据",
+    "dataClues": "企业调查、职业数据",
+    "feasibility": "中等：中介识别",
+    "risks": "中介识别、测量误差",
+    "difference": "把技能适配作为机制而非背景"
+   }
+  },
+  {
+   "type": "mechanism",
+   "title": "AI 暴露影响工资的边界条件未检验",
+   "description": "Brynjolfsson 等（2025）的单企业短期证据与郑世林等（2024）的区域异质性提示边界条件，但未系统检验。",
+   "paper_refs": [
+    "P1",
+    "P7"
+   ],
+   "evidence_refs": [
+    [
+     "P7",
+     "limitation"
+    ],
+    [
+     "P1",
+     "conclusion"
+    ]
+   ],
+   "why_gap": "企业规模、时间、区域等边界条件未作为调节变量。",
+   "novelty_risk": "new",
+   "sufficiency": "insufficient",
+   "topic": {
+    "title": "AI 暴露、任务重构与工资：边界条件的调节效应",
+    "question": "企业规模、时间与区域如何调节 AI 暴露对工资的影响？",
+    "methodClues": "调节效应 + 多企业面板",
+    "dataClues": "企业面板、区域数据",
+    "feasibility": "中等：需多企业样本",
+    "risks": "样本与测量、边界条件定义",
+    "difference": "系统检验边界条件"
+   }
+  }
+ ]
+}
